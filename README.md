@@ -1,16 +1,36 @@
-## Hi there 👋
+# ¡Hola! 👋 Soy Ludmila Bravo Ruiz Diaz
 
-<!--
-**LULAMI/LULAMI** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Analista de Sistemas | Data & Automatización**
 
-Here are some ideas to get you started:
+Estudiante de Analista de Sistemas, con experiencia en análisis de datos, Python, SQL y Power BI. Actualmente en búsqueda de mi primera oportunidad laboral en el área de sistemas/desarrollo.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📍 CABA, Argentina
+
+---
+
+## 🚀 Proyectos destacados
+
+### 📋 Sistema de Automatización - Concurso Docente
+Sistema desarrollado para el Ministerio de Educación que digitaliza y automatiza un proceso que antes se hacía en papel, agilizando la gestión del concurso docente.
+**Stack:** Angular · Java · Spring Boot
+🔗 [Ver repositorio](https://github.com/LULAMI/proyecto-concurso-docente)
+
+### 🏛️ Museo 3D
+Proyecto personal de un recorrido virtual en 3D.
+🔗 [Ver repositorio](https://github.com/LULAMI/museo-3d) <!-- actualizá el link con el nombre real del repo -->
+
+### 🐱 Proyecto Talento Tech
+Proyecto frontend realizado en el marco del programa Talento Tech.
+🔗 [Ver repositorio](https://github.com/LULAMI/talento-tech) <!-- actualizá el link con el nombre real del repo -->
+
+---
+
+## 🛠️ Tecnologías
+
+`Python` `SQL` `Power BI` `Angular` `Java` `Spring Boot`
+
+---
+
+## 📫 Contacto
+
+- LinkedIn: [ludmila-m-bravo-ruiz-díaz](https://linkedin.com/in/ludmila-m-bravo-ruiz-díaz/)
