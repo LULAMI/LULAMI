@@ -1,36 +1,62 @@
-# ¡Hola! 👋 Soy Ludmila Bravo Ruiz Diaz
+# 👋 Hola, soy Ludmila Bravo Ruiz Díaz
 
-**Analista de Sistemas | Data & Automatización**
+** Tecnica Superior Analisis de Sistemas** · CABA, Argentina  
+Análisis funcional · Backend Java/Spring Boot · Frontend React · IA Generativa
 
-Estudiante de Analista de Sistemas, con experiencia en análisis de datos, Python, SQL y Power BI. Actualmente en búsqueda de mi primera oportunidad laboral en el área de sistemas/desarrollo.
-
-📍 CABA, Argentina
+📧 lula.m.brd@gmail.com · [![LinkedIn](https://img.shields.io/badge/LinkedIn-perfil-blue?logo=linkedin)](https://linkedin.com/in/ludmila-m-bravo-ruiz-d%C3%ADaz/)
 
 ---
 
-## 🚀 Proyectos destacados
+## 🚀 Proyectos
 
-### 📋 Sistema de Automatización - Concurso Docente
-Sistema desarrollado para el Ministerio de Educación que digitaliza y automatiza un proceso que antes se hacía en papel, agilizando la gestión del concurso docente.
-**Stack:** Angular · Java · Spring Boot
-🔗 [Ver repositorio](https://github.com/LULAMI/proyecto-concurso-docente)
+### 🤖 CRM-IA — Secretaria Virtual con IA
+Asistente inteligente para organizar un emprendimiento: presupuestos, agenda,
+gestión de mails, WhatsApp y tablero Kanban integrado.
+Usa modelos de IA gratuitos (tipo Ollama) como alternativa a CRMs comerciales.  
+`TypeScript` `IA Generativa` · *repositorio privado*
 
-### 🏛️ Museo 3D
-Proyecto personal de un recorrido virtual en 3D.
-🔗 [Ver repositorio](https://github.com/LULAMI/museo-3d) <!-- actualizá el link con el nombre real del repo -->
+### 📊 Observatorio Predictivo de Tendencias del Mercado
+MVP en equipo multidisciplinario (Innova Lab · Agencia de Habilidades para el Futuro).
+Visualización de tendencias del mercado laboral, socioeconómico y educativo.  
+`React` `TypeScript` · *repositorio privado*
 
-### 🐱 Proyecto Talento Tech
-Proyecto frontend realizado en el marco del programa Talento Tech.
-🔗 [Ver repositorio](https://github.com/LULAMI/talento-tech) <!-- actualizá el link con el nombre real del repo -->
+### 🍷 Vínico — Ecommerce de Vinos
+Aplicación fullstack: catálogo, carrito y checkout en el frontend;
+API REST con gestión de stock en el backend.  
+`React` `Java` `Spring Boot`  
+🔗 [Ver repositorio](https://github.com/lulami/Vinito)
+
+### 💪 Hábitos Atómicos — App de Rutinas y Bienestar
+App para organizar hábitos: rutina de gym, registro de agua,
+alertas de ciclo menstrual, dieta y lista del supermercado.  
+`JavaScript` · *repositorio privado*
+
+### 🏛️ Museo Virtual 3D
+Recorrido interactivo en 3D navegable desde el navegador.  
+`HTML` `Three.js` · *repositorio privado*
+
+### 📋 Concursos Docentes DETS — Ministerio de Educación GCBA
+Sistema para digitalizar la gestión de concursos docentes en los 38 IFTS del GCBA.
+RBAC con 7 roles, documentos digitales firmados, integración institucional.  
+`Java` `Spring Boot` `PostgreSQL` `Angular` `JWT` · *repositorio privado*
+
+### 🐱 GATITOS
+Proyecto de práctica frontend.  
+`HTML` `CSS`  
+🔗 [Ver repositorio](https://github.com/lulami/GATITOS)
 
 ---
 
 ## 🛠️ Tecnologías
 
-`Python` `SQL` `Power BI` `Angular` `Java` `Spring Boot`
+**Backend:** Java · Spring Boot · REST APIs · JWT · PostgreSQL  
+**Frontend:** React · TypeScript · Angular · HTML · CSS  
+**Datos:** SQL · Power BI · Python  
+**IA:** IA Generativa · Coordinación de agentes · Testing funcional  
+**Herramientas:** Git · Jira · Postman · Scrum
 
 ---
 
 ## 📫 Contacto
 
-- LinkedIn: [ludmila-m-bravo-ruiz-díaz](https://linkedin.com/in/ludmila-m-bravo-ruiz-díaz/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ludmila%20Bravo%20Ruiz%20Díaz-blue?logo=linkedin)](https://linkedin.com/in/ludmila-m-bravo-ruiz-d%C3%ADaz/)
